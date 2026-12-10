@@ -1,53 +1,57 @@
 
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #eef5e9;
-    color: #23452c;
-}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Eucalipto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-header {
-    background-color: #14532d;
-    color: white;
-    padding: 20px;
-    text-align: center;
-}
+<header>
+    <h1>🌿 El Eucalipto</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#caracteristicas">Características</a>
+        <a href="#beneficios">Beneficios</a>
+    </nav>
+</header>
 
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
+<section id="inicio" class="principal">
+    <img src="eucalipto.jpg" alt="Árbol de eucalipto">
 
-.principal {
-    text-align: center;
-    padding: 30px;
-}
+    <h2>El árbol de eucalipto</h2>
+    <p>
+        El eucalipto es un árbol originario de Australia.
+        Es conocido por su rápido crecimiento, sus hojas
+        aromáticas y sus múltiples usos.
+    </p>
+</section>
 
-.principal img {
-    width: 80%;
-    max-width: 600px;
-    border-radius: 15px;
-}
+<section id="caracteristicas">
+    <h2>Características</h2>
+    <ul>
+        <li>Puede alcanzar grandes alturas.</li>
+        <li>Tiene hojas alargadas.</li>
+        <li>Su aroma es característico.</li>
+        <li>Es un árbol de rápido crecimiento.</li>
+    </ul>
+</section>
 
-section {
-    padding: 25px;
-    margin: 15px;
-    background: white;
-    border-radius: 12px;
-}
+<section id="beneficios">
+    <h2>Beneficios y usos</h2>
+    <ul>
+        <li>Se utiliza para fabricar papel y madera.</li>
+        <li>Su aceite se usa en algunos productos medicinales.</li>
+        <li>Se planta en parques y jardines.</li>
+        <li>Es importante para la industria maderera.</li>
+    </ul>
+</section>
 
-h2 {
-    color: #176b38;
-}
+<footer>
+    <p>Proyecto escolar sobre el Eucalipto 🌳</p>
+</footer>
 
-li {
-    margin: 10px;
-}
-
-footer {
-    background: #14532d;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
+</body>
+</html>
